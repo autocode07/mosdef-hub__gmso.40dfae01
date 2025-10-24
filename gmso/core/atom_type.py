@@ -71,7 +71,7 @@ class AtomType(ParametricPotential):
         tags=None,
     ):
         if overrides is None:
-            overrides = set()
+            pass
 
         super(AtomType, self).__init__(
             name=name,
