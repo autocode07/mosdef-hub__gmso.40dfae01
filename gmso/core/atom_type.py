@@ -115,6 +115,7 @@ class AtomType(ParametricPotential):
         return self.__dict__.get("overrides_")
 
     @property
+    @property
     def description(self):
         """Return the description of the atom_type."""
         return self.__dict__.get("description_")
